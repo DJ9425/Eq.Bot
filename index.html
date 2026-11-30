@@ -64,8 +64,9 @@
     .authors { max-width: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; font-weight: 700; }
     .affiliations { max-width: 60rem; margin: .35rem auto 0; color: var(--muted); font-size: .92rem; }
     .affiliations span { display: inline-block; margin-inline: .4rem; }
-    .project-code { display: inline-block; margin-top: .85rem; padding: .35rem 1.05rem; border-radius: .4rem; background: var(--teal-dark); color: var(--white); font-weight: 650; text-decoration: none; }
-    .project-code:hover { background: var(--teal); color: var(--white); }
+    .project-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin-top: .85rem; }
+    .project-link { display: inline-block; padding: .35rem 1.05rem; border-radius: .4rem; background: var(--teal-dark); color: var(--white); font-weight: 650; text-decoration: none; }
+    .project-link:hover { background: var(--teal); color: var(--white); }
     .section { padding-block: clamp(2rem, 4.5vw, 3.7rem); border-bottom: 1px solid var(--line); scroll-margin-top: .8rem; }
     .tinted { background: var(--paper); }
     .section-head { margin-bottom: 1.45rem; }
@@ -181,7 +182,10 @@
               <span><sup>†</sup> Correspondence: <a href="mailto:wangyd@cnu.edu.cn">wangyd@cnu.edu.cn</a>, <a href="mailto:zshao@cnu.edu.cn">zshao@cnu.edu.cn</a></span>
             </p>
           </div>
-          <a class="project-code" href="https://github.com/CNU-Bot-Group/Eq.Bot">Code</a>
+          <div class="project-links">
+            <a class="project-link" href="https://arxiv.org/abs/2511.15194">arXiv</a>
+            <a class="project-link" href="https://github.com/CNU-Bot-Group/Eq.Bot">Code</a>
+          </div>
         </header>
         <div class="hero-grid" id="abstract">
           <h2 class="overview-title">Overview</h2>
