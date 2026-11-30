@@ -60,7 +60,12 @@
     .hero-figure a { display: block; }
     .hero-figure img { padding: .45rem; }
     .hero-figure figcaption { padding: .5rem .75rem; font-size: .92rem; color: var(--muted); text-align: center; }
-    .submission-status { max-width: none; margin-top: .8rem; color: var(--muted); font-size: 1rem; font-weight: 680; }
+    .people { margin-top: 1rem; }
+    .authors { max-width: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; font-weight: 700; }
+    .affiliations { max-width: 60rem; margin: .35rem auto 0; color: var(--muted); font-size: .92rem; }
+    .affiliations span { display: inline-block; margin-inline: .4rem; }
+    .project-code { display: inline-block; margin-top: .85rem; padding: .35rem 1.05rem; border-radius: .4rem; background: var(--teal-dark); color: var(--white); font-weight: 650; text-decoration: none; }
+    .project-code:hover { background: var(--teal); color: var(--white); }
     .section { padding-block: clamp(2rem, 4.5vw, 3.7rem); border-bottom: 1px solid var(--line); scroll-margin-top: .8rem; }
     .tinted { background: var(--paper); }
     .section-head { margin-bottom: 1.45rem; }
@@ -160,7 +165,23 @@
         <header class="project-heading">
           <p class="kicker">Robot learning · Geometric equivariance</p>
           <h1 id="page-title">Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation</h1>
-          <p class="submission-status">Anonymous submission</p>
+          <div class="people">
+            <p class="authors">
+              <span>Jian Deng<sup>1</sup></span>
+              <span>Yuandong Wang<sup>1†</sup></span>
+              <span>Yangfu Zhu<sup>1</sup></span>
+              <span>Tao Feng<sup>2</sup></span>
+              <span>Tianyu Wo<sup>3</sup></span>
+              <span>Zhenzhou Shao<sup>1†</sup></span>
+            </p>
+            <p class="affiliations">
+              <span><sup>1</sup> Beijing Key Laboratory of Light Industrial Robot and Safety Verification, Capital Normal University</span>
+              <span><sup>2</sup> Department of Computer Science and Technology, Tsinghua University</span>
+              <span><sup>3</sup> School of Software, Beihang University</span>
+              <span><sup>†</sup> Correspondence: <a href="mailto:wangyd@cnu.edu.cn">wangyd@cnu.edu.cn</a>, <a href="mailto:zshao@cnu.edu.cn">zshao@cnu.edu.cn</a></span>
+            </p>
+          </div>
+          <a class="project-code" href="https://github.com/CNU-Bot-Group/Eq.Bot">Code</a>
         </header>
         <div class="hero-grid" id="abstract">
           <h2 class="overview-title">Overview</h2>
